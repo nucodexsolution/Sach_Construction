@@ -3,9 +3,9 @@ export const contactConfig = {
    * Replace these placeholders with verified business contact details.
    * Leave as empty string '' if not yet configured so the UI does not render fake links.
    */
-  phoneDisplay: '', // e.g. '+91 98XXX XXXXX'
-  phoneHref: '', // e.g. 'tel:+9198XXXXXXXX'
-  whatsappNumber: '', // e.g. '9198XXXXXXXX' (country code + number, no + or spaces)
+  phoneDisplay: '+91 70281 30022',
+  phoneHref: 'tel:+917028130022',
+  whatsappNumber: '917028130022',
   email: '', // e.g. 'info@sachconstructionmastery.com'
   officeAddress: '', // Leave empty until verified office address is supplied
   instagramUrl: 'https://www.instagram.com/sach_constructionmastery/',
